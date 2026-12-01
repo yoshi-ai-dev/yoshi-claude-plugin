@@ -2,7 +2,7 @@
   "name": "yoshi",
   "displayName": "Yoshi",
   "version": "1.0.0",
-  "description": "Yoshi turns your words into financial action. Ask about your cash, spending, and investments, and prepare transfers, trades, and automations from Claude. You review each action and approve it with your passkey in the Yoshi app. This is general information, not investment, tax, or legal advice, and the plugin gives no personal recommendation to buy or sell.",
+  "description": "Yoshi turns your words into financial action. Ask about your cash, spending, and investments, and prepare transfers, trades, and automations from Claude. You review each action and approve it with your passkey in the Yoshi app. An automation that runs automatically moves only the amount you approved there, up to any maximum per run you set. This is general information, not investment, tax, or legal advice, and the plugin gives no personal recommendation to buy or sell.",
   "author": {
     "name": "Yoshi AI Inc",
     "url": "https://yoshi.ai/"

@@ -25,7 +25,11 @@ Claude never moves your money. When you ask for a transfer, a trade, a mailed ch
 
 An automation is a standing instruction, such as a weekly transfer. You approve each one in the Yoshi app with your passkey, and you choose there whether it asks before each run or runs automatically.
 
-An automation that runs automatically can move only what its approved terms allow. The approval screen shows the amount for each run, or the rule that calculates it, and any limit per run, day, week, or month. Yoshi applies those terms to every run. From Claude you can pause or resume an automation you already approved. Resuming restores the terms you approved. Claude cannot change an amount, a limit, or the run setting of an existing automation, and a new automation stays inactive until you approve it in the Yoshi app.
+An automation that runs automatically can move only what its approved terms allow. The approval screen shows the amount for each run, or the rule that calculates it, and any limit per run, day, week, or month. Yoshi applies those terms to every run.
+
+The ceiling for each run is the amount you approved. For a fixed amount, that dollar amount is the ceiling. For a calculated amount, the ceiling is the maximum per run you approved with the rule; if you approved a rule with no maximum, the rule alone sets the amount. A limit per day, week, or month that you approved caps the total across runs.
+
+From Claude you can pause or resume an automation you already approved. Resuming restores the terms you approved. Claude cannot change an amount, a limit, or the run setting of an existing automation, and a new automation stays inactive until you approve it in the Yoshi app.
 
 ## Not financial advice
 
