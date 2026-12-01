@@ -21,7 +21,26 @@ A Yoshi account. Sign up at [yoshi.ai](https://yoshi.ai/).
 
 Claude never moves your money. When you ask for a transfer, a trade, a mailed check, or an automation, Yoshi prepares a request and gives you a link. Nothing happens until you open the Yoshi app, review the details, and approve with your passkey. You can ask Claude whether a request was approved and whether it went through.
 
-Personal calls on a security, such as whether to buy or sell, come from Yoshi and are relayed as written. Claude does not add its own.
+## Automations and their limits
+
+An automation is a standing instruction, such as a weekly transfer. You approve each one in the Yoshi app with your passkey, and you choose there whether it asks before each run or runs automatically.
+
+An automation that runs automatically can move only what its approved terms allow. The approval screen shows the amount for each run, or the rule that calculates it, and any limit per run, day, week, or month. Yoshi applies those terms to every run. From Claude you can pause or resume an automation you already approved. Resuming restores the terms you approved. Claude cannot change an amount, a limit, or the run setting of an existing automation, and a new automation stays inactive until you approve it in the Yoshi app.
+
+## Not financial advice
+
+Nothing Claude says through this plugin is investment, tax, or legal advice. It is general information based on your Yoshi data and on market data. The plugin gives no personal recommendation to buy, sell, or hold a security, and Claude is told not to add one. The decision to trade is yours. Investments are not FDIC insured, are not deposits, and may lose value.
+
+## Who provides the regulated services
+
+Yoshi serves customers in the United States.
+
+| Service | Provided by | Registration |
+| --- | --- | --- |
+| Securities products and brokerage services, including the trades you prepare here | Apex Clearing Corporation | SEC-registered broker-dealer, member of FINRA and SIPC. SEC number 8-23522, CRD number 13071. [FINRA BrokerCheck](https://www.finra.org/brokercheck) |
+| Cash Account and banking services, including the transfers and mailed checks you prepare here | Column N.A., Member FDIC | National bank supervised by the Office of the Comptroller of the Currency. FDIC certificate number 58224 |
+
+Yoshi is a financial technology company, not a bank.
 
 ## Privacy and support
 
